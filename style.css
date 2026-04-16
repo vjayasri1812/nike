@@ -1,0 +1,493 @@
+.maincontainer{
+    height:45px;
+    width:100%;
+    background-color:rgba(239, 232, 232, 0.551);  
+}
+.pi{
+    height:30px;
+    width:1450px;
+    display:flex;
+    justify-content:flex-end;
+    color:black;
+    gap:15px;
+    font-size:15px;
+    padding-top:5px;
+}
+.ti{
+    height:70px;
+    width:1000px;
+    display:flex;
+    justify-content:flex-end;
+    color:black;
+    gap:17px;
+    font-size:28px;
+    text-align: center;
+    position: sticky;
+}
+.jai{
+    height: 70px;
+    width:70px;
+    position: absolute;
+    top:60px;
+    right:1400px;
+}
+.yoge{
+    height: 20px;
+    width:20px;
+    position: absolute;
+    top:80px;
+    right:120px;
+}
+.sugan{
+    height: 25px;
+    width:25px;
+    position: absolute;
+    top:75px;
+    right:80px;
+}
+.vin{
+    height:35px;
+    width:30px;
+    position: absolute;
+    top:72px;
+    right:40px;
+}
+.yo{
+    height:40px;
+    width:1500px;
+    color:black;
+    font-size:15px;
+    text-align: center;
+    background-color: rgb(246, 250, 250);
+    position: absolute;
+    top: 100px;
+    
+}
+.dhan{
+    height: 550px;
+    width:1520px;
+}
+.vim{
+    font-size:75px;
+    position: absolute;
+    top:400px;
+    color: white;
+    right:270px;
+}
+.aru{
+    font-size:17px;
+    position: absolute;
+    top:520px;
+    color: white;
+    right:350px;
+}
+.exp{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 130px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:560px;
+        right:780px;
+        
+}
+.wat{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 130px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:560px;
+        right:620px;
+        
+}
+.pl{
+    height:17px;
+    width:26px;
+    position: absolute;
+    top:579px;
+    right:630px;
+}
+.bigboss{
+    height: 600px;
+    width:100%;
+    background-color:rgba(240, 236, 236, 0.892);
+    position:absolute;
+    top:720px;
+}
+.sho{
+    height:850px;
+    width:750px;
+}
+.pinky{
+    height:850px;
+    width:750px;
+
+}
+.des{
+    position: absolute;
+    top:820px;
+    font-size: 16px;
+    right:1280px;
+    color:white
+}
+.air{
+    position: absolute;
+    top:840px;
+    font-size: 25px;
+    right:1290px;
+    color: white;
+}
+.ex{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 143px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:890px;
+        right:1320px;
+        
+}
+.fea{
+    font-size: 45px;
+}
+.com{
+    position: absolute;
+    top:830px;
+    font-size: 16px;
+    right:513px;
+    color:rgb(26, 20, 23)
+}
+.bui{
+    position: absolute;
+    top:840px;
+    font-size: 25px;
+    right:530px;
+    color: rgb(15, 15, 15);
+}
+.exl{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 143px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:900px;
+        right:550px;
+        
+}
+.lap{
+    height: 900px;
+    width:100%;
+    background-color:rgba(240, 236, 236, 0.892);
+    position:absolute;
+    top:1680px;
+}
+.nik{
+    height:850px;
+    width:750px;
+}
+.omg{
+    
+    position: absolute;
+    top:700px;
+    font-size: 16px;
+    right:1360px;
+    color:rgb(26, 20, 23)
+}
+.doc{
+    position: absolute;
+    top:730px;
+    font-size: 25px;
+    right:1300px;
+    color: rgb(15, 15, 15);
+}
+.shp{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 140px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:790px;
+        right:1320px;
+        
+}.jean{
+    height:850px;
+    width:750px;
+}.bob{
+    
+    position: absolute;
+    top:700px;
+    font-size: 16px;
+    right:115px;
+    color:rgb(26, 20, 23)
+}
+.dog{
+    position: absolute;
+    top:760px;
+    font-size: 27px;
+    right:100px;
+    color: rgb(6, 5, 5);
+}
+.sop{
+        border-radius: 50px;
+        color:black;
+        font-size: 19px;
+        height: 35px;
+        width: 140px;
+        text-align: center;
+        margin-top:10px;
+        position: absolute;
+        top:790px;
+        right:100px;
+}
+.der{
+    
+    height: 800px;
+    width:100%;
+    background-color:rgba(240, 236, 236, 0.892);
+    position:absolute;
+    top:2560px;
+}
+.spot{
+    font-size: 40px;
+    position: absolute;
+    top:0px;
+}.vir{
+    height: 600px;
+    width:400px;
+    position: absolute;
+    top:100px;
+    border-radius: 15px;
+    right:1010px;
+}
+.sin{
+    height: 600px;
+    width:400px;
+    position: absolute;
+    top:100px;
+    border-radius: 15px;
+    right:550px;
+}
+.char{
+    height: 600px;
+    width:400px;
+    position: absolute;
+    top:100px;
+    border-radius: 15px;
+    right:70px;
+}
+.cri{
+    font-size: 30px;
+    position: absolute;
+    top:700px;
+    right:1330px;
+}
+.tri{
+    font-size: 30px;
+    position: absolute;
+    top:700px;
+    right:800px;
+}
+.run{
+    font-size: 30px;
+    position: absolute;
+    top:700px;
+    right:350px;
+}
+.cute{
+    height:90px;
+    width:1000px;
+    position: absolute;
+    top:50px;
+    right:245px;
+}
+.eru{
+    height: 800px;
+    width:100%;
+    background-color:white;
+    position:absolute;
+    top:3350px;
+}
+.lig{
+    height:70px;
+    width:1000px;
+    position: absolute;
+    top:200px;
+    right:300px;
+
+}
+.red{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:1000px;
+    top:300px;
+}
+.white{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:900px;
+    top:300px;
+
+}
+.black{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:800px;
+    top:300px;
+}
+.grey{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:700px;
+    top:300px;
+}
+.tights{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:600px;
+    top:300px;
+
+}
+.lblue{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:500px;
+    top:300px;
+
+}
+.jack{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:400px;
+    top:300px;
+    
+}
+.que{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:1090px;
+    top:300px;
+}
+.dunk{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:1090px;
+    top:400px;
+}
+.bottom{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:1000px;
+    top:400px;
+}
+.cup{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:900px;
+    top:400px;
+}
+.cap{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:800px;
+    top:400px;
+}
+.bras{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:700px;
+    top:400px;
+
+}
+.court{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:600px;
+    top:400px;
+}
+.shorts{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:500px;
+    top:400px;
+
+}    
+.dmk{
+    height: 100px;
+    width:100px;
+    position: absolute;
+    right:400px;
+    top:400px;
+}
+.part5{
+    width:0px;
+    height:0px;
+}
+.part5 ul{
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(67, 66, 66);
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    padding-left: 100px;
+    position: absolute;
+    top:3900px;
+}
+.top a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+    
+
+
+    
+        
+    
+
+
+
